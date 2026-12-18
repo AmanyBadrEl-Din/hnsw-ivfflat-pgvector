@@ -1,0 +1,6 @@
+# Versions recorded in runs/run_20261209_170156_meta.json and the paper (Python 3.11.9)
+numpy==2.4.6
+psycopg[binary]==3.3.9
+h5py==3.16.0
+pgvector
+matplotlib

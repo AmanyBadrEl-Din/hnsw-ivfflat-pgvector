@@ -1,0 +1,41 @@
+{
+  "timestamp": "20261209_170156",
+  "n_vectors": 100000,
+  "n_queries": 1000,
+  "top_k": 10,
+  "runs_per_setting": 3,
+  "builds_per_index": 3,
+  "distance": "L2",
+  "dataset": "SIFT-128 (ANN-Benchmarks), first 100,000 train vectors, first 1,000 test vectors",
+  "ivfflat": {
+    "lists": 100,
+    "probes": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ]
+  },
+  "hnsw": {
+    "m": 16,
+    "ef_construction": 64,
+    "ef_search": [
+      10,
+      40,
+      100,
+      200
+    ]
+  },
+  "session": {
+    "maintenance_work_mem": "512MB",
+    "max_parallel_maintenance_workers": 0
+  },
+  "postgres": "PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+  "pgvector": "0.8.7",
+  "python": "3.11.9",
+  "numpy": "2.4.6",
+  "psycopg": "3.3.9",
+  "os": "Windows-10-10.0.22631-SP0",
+  "total_minutes": 3.4
+}

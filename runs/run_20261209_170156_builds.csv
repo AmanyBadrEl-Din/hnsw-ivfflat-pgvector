@@ -1,0 +1,7 @@
+method,build_number,build_time_s,index_size_bytes
+IVFFlat,1,0.79,55058432
+IVFFlat,2,0.67,55025664
+IVFFlat,3,0.67,55042048
+HNSW,1,23.27,83288064
+HNSW,2,23.15,83189760
+HNSW,3,23.84,83230720
